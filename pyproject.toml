@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oshudh-expiry-guard"
+version = "0.1.0"
+description = "Offline batch-expiry and FEFO audit for Bangladesh pharmacies: expired quarantine, supplier-return window, sell-through projection, EN/BN drafts."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Abu Samet Ibna Haque" }]
+keywords = ["pharmacy", "expiry", "fefo", "bangladesh", "inventory", "medicine"]
+
+[project.scripts]
+oshudh-expiry-guard = "oshudh_expiry_guard.cli:main"
+
+[tool.setuptools]
+packages = ["oshudh_expiry_guard"]
