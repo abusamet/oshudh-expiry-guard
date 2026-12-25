@@ -1,0 +1,8 @@
+sku,generic,batch,expiry,qty,unit_cost,mrp,supplier,received,monthly_sales
+Example Paracetamol 500mg,Paracetamol,A24,11/2026,30,45,60,Demo Pharma Distributor,2026-06-01,20
+Example Paracetamol 500mg,Paracetamol,B11,08/2027,50,45,60,Demo Pharma Distributor,2026-11-01,20
+Example Omeprazole 20mg,Omeprazole,C07,01/2027,120,110,140,Demo Pharma Distributor,2026-10-15,25
+Example Cetirizine 10mg,Cetirizine,D19,10/2026,18,35,50,Sample Medicine Supply,2026-04-01,10
+Example Vitamin D3 1000IU,Cholecalciferol,E02,03/2027,40,220,300,Sample Medicine Supply,2026-12-01,8
+Example Antacid Syrup 200ml,Aluminium Hydroxide,F31,,12,90,120,Sample Medicine Supply,2026-09-01,6
+Example Salbutamol Inhaler,Salbutamol,G44,06/2028,15,180,240,Demo Pharma Distributor,2026-12-10,5
