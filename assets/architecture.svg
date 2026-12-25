@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300">
+  <rect width="1280" height="300" fill="#0b1f3a"/>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#ffffff" text-anchor="middle">
+    <rect x="40" y="105" width="240" height="90" rx="14" fill="#123a5f" stroke="#c9a227"/>
+    <text x="160" y="145">Batch CSV</text><text x="160" y="178" font-size="18" fill="#b8c7dd">sku · batch · expiry</text>
+    <rect x="360" y="105" width="240" height="90" rx="14" fill="#123a5f" stroke="#2dd4bf"/>
+    <text x="480" y="145">Expiry audit</text><text x="480" y="178" font-size="18" fill="#b8c7dd">verdicts · FEFO rank</text>
+    <rect x="680" y="105" width="240" height="90" rx="14" fill="#123a5f" stroke="#c9a227"/>
+    <text x="800" y="145">Sell-through</text><text x="800" y="178" font-size="18" fill="#b8c7dd">leftover taka at risk</text>
+    <rect x="1000" y="105" width="240" height="90" rx="14" fill="#123a5f" stroke="#2dd4bf"/>
+    <text x="1120" y="145">Action drafts</text><text x="1120" y="178" font-size="18" fill="#b8c7dd">quarantine · returns</text>
+    <g stroke="#c9a227" stroke-width="3"><path d="M280 150 H355"/><path d="M600 150 H675"/><path d="M920 150 H995"/></g>
+  </g>
+</svg>
